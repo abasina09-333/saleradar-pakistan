@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "SaleRadar Pakistan",
+    "slug": "saleradar-pakistan",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0E4D34",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.saleradar.pakistan"
+    },
+    "android": {
+      "package": "com.saleradar.pakistan",
+      "adaptiveIcon": {
+        "backgroundColor": "#0E4D34",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
